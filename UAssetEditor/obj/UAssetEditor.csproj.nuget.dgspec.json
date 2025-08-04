@@ -1,20 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Code\\C#\\UAssetEditor\\UAssetEditor\\UAssetEditor.csproj": {}
+    "D:\\work\\StudyDemo\\Back\\UAssetEditor\\UAssetEditor\\UAssetEditor.csproj": {}
   },
   "projects": {
-    "D:\\Code\\C#\\UAssetAPI\\UAssetAPI\\UAssetAPI.csproj": {
+    "D:\\work\\StudyDemo\\Back\\UAssetEditor\\UAssetAPI\\UAssetAPI\\UAssetAPI.csproj": {
       "version": "1.0.2",
       "restore": {
-        "projectUniqueName": "D:\\Code\\C#\\UAssetAPI\\UAssetAPI\\UAssetAPI.csproj",
+        "projectUniqueName": "D:\\work\\StudyDemo\\Back\\UAssetEditor\\UAssetAPI\\UAssetAPI\\UAssetAPI.csproj",
         "projectName": "UAssetAPI",
-        "projectPath": "D:\\Code\\C#\\UAssetAPI\\UAssetAPI\\UAssetAPI.csproj",
-        "packagesPath": "C:\\Users\\VIVA\\.nuget\\packages\\",
-        "outputPath": "D:\\Code\\C#\\UAssetAPI\\UAssetAPI\\obj\\",
+        "projectPath": "D:\\work\\StudyDemo\\Back\\UAssetEditor\\UAssetAPI\\UAssetAPI\\UAssetAPI.csproj",
+        "packagesPath": "C:\\Users\\houshaotao.AD\\.nuget\\packages\\",
+        "outputPath": "D:\\work\\StudyDemo\\Back\\UAssetEditor\\UAssetAPI\\UAssetAPI\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\VIVA\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\houshaotao.AD\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -22,9 +26,9 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
-          "http://nuget.lan.wiqun.com/repository/nuget-hosted/v3/index.json": {},
-          "https://api.nuget.org/v3/index.json": {}
+          "D:\\work\\NugetTest": {},
+          "https://nuget.cdn.azure.cn/v3/index.json": {},
+          "https://nuget.lan.wiqun.com/repository/nuget-hosted/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
@@ -41,7 +45,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -72,21 +77,25 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.412/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\Code\\C#\\UAssetEditor\\UAssetEditor\\UAssetEditor.csproj": {
+    "D:\\work\\StudyDemo\\Back\\UAssetEditor\\UAssetEditor\\UAssetEditor.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Code\\C#\\UAssetEditor\\UAssetEditor\\UAssetEditor.csproj",
+        "projectUniqueName": "D:\\work\\StudyDemo\\Back\\UAssetEditor\\UAssetEditor\\UAssetEditor.csproj",
         "projectName": "UAssetEditor",
-        "projectPath": "D:\\Code\\C#\\UAssetEditor\\UAssetEditor\\UAssetEditor.csproj",
-        "packagesPath": "C:\\Users\\VIVA\\.nuget\\packages\\",
-        "outputPath": "D:\\Code\\C#\\UAssetEditor\\UAssetEditor\\obj\\",
+        "projectPath": "D:\\work\\StudyDemo\\Back\\UAssetEditor\\UAssetEditor\\UAssetEditor.csproj",
+        "packagesPath": "C:\\Users\\houshaotao.AD\\.nuget\\packages\\",
+        "outputPath": "D:\\work\\StudyDemo\\Back\\UAssetEditor\\UAssetEditor\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\VIVA\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\houshaotao.AD\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -94,16 +103,16 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
-          "http://nuget.lan.wiqun.com/repository/nuget-hosted/v3/index.json": {},
-          "https://api.nuget.org/v3/index.json": {}
+          "D:\\work\\NugetTest": {},
+          "https://nuget.cdn.azure.cn/v3/index.json": {},
+          "https://nuget.lan.wiqun.com/repository/nuget-hosted/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\Code\\C#\\UAssetAPI\\UAssetAPI\\UAssetAPI.csproj": {
-                "projectPath": "D:\\Code\\C#\\UAssetAPI\\UAssetAPI\\UAssetAPI.csproj"
+              "D:\\work\\StudyDemo\\Back\\UAssetEditor\\UAssetAPI\\UAssetAPI\\UAssetAPI.csproj": {
+                "projectPath": "D:\\work\\StudyDemo\\Back\\UAssetEditor\\UAssetAPI\\UAssetAPI\\UAssetAPI.csproj"
               }
             }
           }
@@ -117,7 +126,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -138,7 +148,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.412/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

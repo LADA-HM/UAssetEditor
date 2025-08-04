@@ -1,12 +1,9 @@
-﻿// See https://aka.ms/new-console-template for more information
-using UAssetAPI.UnrealTypes;
+﻿using UAssetAPI.UnrealTypes;
 using UAssetAPI;
 using UAssetAPI.Unversioned;
 using UAssetAPI.ExportTypes;
 using UAssetAPI.PropertyTypes.Objects;
 using UAssetEditor;
-using System.IO;
-using System.Net.Http.Json;
 using System.Text;
 
 // TODOLIST:
@@ -47,7 +44,7 @@ foreach(var kvp in lodConvertMap)
 
     var sourceUsedBoneIndicesData = getData(sourceAsset, kvp.Key, "UsedBoneIndices");
     var targetUsedBoneIndicesData = getData(targetAsset, kvp.Value, "UsedBoneIndices");
-    Helper.CopyArrayPropertyData((ArrayPropertyData)sourceUsedBoneIndicesData, (ArrayPropertyData)targetUsedBoneIndicesData);
+    UsedBoneIndices.CopyUsedBoneIndices((ArrayPropertyData)sourceUsedBoneIndicesData, (ArrayPropertyData)targetUsedBoneIndicesData);
 }
 targetAsset.UseSeparateBulkDataFiles = false;
 var resultAssetPath = Path.Combine("Assets", "result", "test.uasset");

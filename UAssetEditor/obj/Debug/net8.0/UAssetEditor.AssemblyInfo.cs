@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UAssetEditor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2dc1604444dc5056ac2279fa6344e007c9c44e4f")]
 [assembly: System.Reflection.AssemblyProductAttribute("UAssetEditor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UAssetEditor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

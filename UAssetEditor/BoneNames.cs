@@ -12,7 +12,7 @@ namespace UAssetEditor
 {
     public static class BoneNames
     {
-        // 复制Vertices属性值
+        // 复制BoneNames属性值
         public static void CopyBoneNames(ArrayPropertyData sourceBoneNames, ArrayPropertyData targetBoneNames, UAsset targetAsset)
         {
             var nameMap = targetAsset.GetNameMapIndexList();
